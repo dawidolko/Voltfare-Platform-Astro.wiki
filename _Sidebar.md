@@ -1,6 +1,7 @@
 ### [[Voltfare-Platform-Astro|Home]]
 
 - [[Home|Home]]
+- [Features](https://github.com/dawidolko/Voltfare-Platform-Astro/wiki/Home#features)
 - [[Getting Started|Getting-Started]]
 - [[Architecture|Architecture]]
 - [[Deployment|Deployment]]
