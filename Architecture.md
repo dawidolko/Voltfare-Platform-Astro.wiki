@@ -40,6 +40,8 @@ flowchart LR
   B --> P[GitHub Pages]
 ```
 
+![Price history](https://raw.githubusercontent.com/dawidolko/Voltfare-Platform-Astro/main/docs/readme/history-desktop-dark.png)
+
 ## Notes
 
 - `run-all.mjs` runs every job in turn. A failing source keeps its previous snapshot and the run exits with an error at the end, so the workflow still commits what did refresh.

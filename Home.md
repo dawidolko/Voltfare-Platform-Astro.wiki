@@ -1,5 +1,7 @@
 # Voltfare
 
+![Voltfare: a picture of the project above a band with its logo, its name and voltfare.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Voltfare-Platform-Astro/images/banner.jpg)
+
 Voltfare answers one question: how much does 100 km cost on electricity, and how much on petrol? It puts EU Weekly Oil Bulletin fuel prices next to the Eurostat household electricity price and the prices of public chargers in Poland from the EIPA register and Open Charge Map. Every number shows its source and the date of its data. Polish is at `/`, English at `/en/`.
 
 It is a fully static Astro site with Svelte islands, served by GitHub Pages. A scheduled GitHub Actions job refreshes JSON snapshots in `data/` every three hours and redeploys.
@@ -16,6 +18,10 @@ It is a fully static Astro site with Svelte islands, served by GitHub Pages. A s
 - Petrol, diesel and LPG prices for every EU country in a ticker, in the national currency.
 - WCAG 2.2 AA target in both themes, full keyboard use; old Polish paths redirect.
 
+![Home page, light theme](https://raw.githubusercontent.com/dawidolko/Voltfare-Platform-Astro/main/docs/readme/home-desktop-light.png)
+
+![The calculator](https://raw.githubusercontent.com/dawidolko/Voltfare-Platform-Astro/main/docs/readme/compare-desktop-light.png)
+
 ## Data sources
 
 | Source | What it gives |
@@ -26,6 +32,8 @@ It is a fully static Astro site with Svelte islands, served by GitHub Pages. A s
 | Open Charge Map | Charger locations and connectors (needs a free API key) |
 
 Terms: [.docs/data-sources.md](https://github.com/dawidolko/Voltfare-Platform-Astro/blob/main/.docs/data-sources.md).
+
+![Data sources](https://raw.githubusercontent.com/dawidolko/Voltfare-Platform-Astro/main/docs/readme/sources-desktop-light.png)
 
 ## Tech stack
 
